@@ -1,17 +1,21 @@
-<h1>Accounting automation tools</h1>
+<h1>Accounting automation tools, web apps and websites</h1>
 
 <p>
-  Tools built by <a href="https://kakhaniandassociates.com/CAAkhilKakhani/">Akhil Kakhani</a>, Chartered
-  Accountant (ICAI), for accounting, tax, audit and business work in India. Each tool below shows what it
-  works with, what it can do and its main features.
+  I am <a href="https://kakhaniandassociates.com/CAAkhilKakhani/">Akhil Kakhani</a>, Chartered Accountant
+  (ICAI). This page shows the tools I have built for accounting, tax, audit and business work in India, and
+  the web apps, websites and Android apps I have built. Each entry shows what it works with, what it can do
+  and its main features. The web apps and websites also link to the live site.
 </p>
 
 <p>
-  This repository describes the tools only. Their code is not published, client data is kept confidential,
-  and the outputs of the accounting, tax and audit tools are reviewed before they are relied on. Some tools are still being developed further.
+  This repository describes the tools, web apps and websites only. Their code is not published, client data
+  is kept confidential, and the outputs of the accounting, tax and audit tools are reviewed before they are
+  relied on. Some tools are still being developed further.
 </p>
 
 <h2>At a glance</h2>
+
+<p><b>Tools</b></p>
 
 <table>
   <tr><th align="left">Tool</th><th align="left">Works with</th><th align="left">In one line</th></tr>
@@ -23,10 +27,20 @@
   <tr><td><a href="#e-commerce-sync-ai">E-commerce Sync AI</a></td><td>A client's own online store, Tally, BusyWin</td><td>Store files to GST-ready entries</td></tr>
   <tr><td><a href="#compuoffice-automation">CompuOffice Automation</a></td><td>CompuOffice</td><td>Client reminders and bulk ITR downloads</td></tr>
   <tr><td><a href="#itr-access">ITR Access</a></td><td>Client ITR PDFs and documents</td><td>Client self-service document portal</td></tr>
-  <tr><td><a href="#desk">Desk</a></td><td>Android</td><td>Office task management</td></tr>
   <tr><td><a href="#proforma-maker">Proforma Maker</a></td><td>Android</td><td>Instant proforma invoices</td></tr>
   <tr><td><a href="#event-invitation-app">Event Invitation App</a></td><td>Member events</td><td>Digital invites for member events</td></tr>
   <tr><td><a href="#trialroom-ai">TrialRoom AI</a></td><td>Online stores</td><td>Virtual try-on for shoppers</td></tr>
+</table>
+
+<p><b>Web apps and websites</b></p>
+
+<table>
+  <tr><th align="left">Project</th><th align="left">Live site</th><th align="left">In one line</th></tr>
+  <tr><td><a href="#finance-tools-and-community-platform">Finance tools and community platform</a></td><td><a href="https://commercestuff.in">commercestuff.in</a></td><td>Tools, templates and a network for accounting and tax professionals</td></tr>
+  <tr><td><a href="#desk">Desk</a></td><td><a href="https://desk.commercestuff.in">desk.commercestuff.in</a></td><td>Business workspace web app with an Android app</td></tr>
+  <tr><td><a href="#online-study-books-reader">Online study books reader</a></td><td><a href="https://study.pgaccuracy.com">study.pgaccuracy.com</a></td><td>Reader and store for exam study books</td></tr>
+  <tr><td><a href="#retail-store-website">Retail store website</a></td><td><a href="https://nakodaempire.com">nakodaempire.com</a></td><td>Store catalogue with WhatsApp ordering</td></tr>
+  <tr><td><a href="#professional-services-firm-website-with-client-portal">Professional-services firm website with client portal</a></td><td><a href="https://kakhaniandassociates.com">kakhaniandassociates.com</a></td><td>Firm website with a secure client area</td></tr>
 </table>
 
 <h2>Accounting, tax and audit</h2>
@@ -124,12 +138,84 @@
   <li>Frees staff time for higher-value work</li>
 </ol>
 
-<h2>Apps</h2>
+<h2>Web apps and websites</h2>
+
+<h3>Finance tools and community platform</h3>
+<p>A website where accounting and tax professionals find tools, templates and each other.</p>
+<p><b>Live site:</b> <a href="https://commercestuff.in">commercestuff.in</a></p>
+<p><b>Works with:</b> web browsers; downloadable Excel templates</p>
+<p><b>What it can do:</b> brings together a tools library of 50+ calculators, formatters and Excel templates, 500+ templates, a professional network directory, a community board and a guides blog. Built for a community of 65,000+ professionals, with simple navigation as the catalogue keeps growing.</p>
+<p><b>Features</b></p>
+<ol>
+  <li>Tools library with 50+ calculators, formatters and Excel templates</li>
+  <li>Each tool with its own page and download flow</li>
+  <li>500+ templates</li>
+  <li>Professional network directory</li>
+  <li>Community board</li>
+  <li>Guides blog</li>
+</ol>
 
 <h3>Desk</h3>
-<p><b>Works with:</b> Android</p>
-<p><b>What it can do:</b> manages work inside an office. Tasks are assigned to staff and progress can be followed from anywhere.</p>
-<p><b>Features:</b> task assignment, team tracking</p>
+<p>A business workspace web app with an Android app, for small firms and businesses.</p>
+<p><b>Live site:</b> <a href="https://desk.commercestuff.in">desk.commercestuff.in</a></p>
+<p><b>Works with:</b> web browsers and Android</p>
+<p><b>What it can do:</b> keeps tasks and deadlines, clients and records, GST invoices and receipts, fees, stock and attendance in one place. Tasks are assigned to staff and progress can be followed from anywhere. Each of 37 industries (CA firms, schools, clinics, transporters and more) gets its own setup on sign-up.</p>
+<p><b>Features</b></p>
+<ol>
+  <li>Tasks and deadlines, with task assignment and team tracking</li>
+  <li>Clients and records</li>
+  <li>GST invoices and receipts</li>
+  <li>Fees, stock and attendance</li>
+  <li>Its own setup for each of 37 industries, chosen on sign-up</li>
+  <li>Web app plus Android app</li>
+  <li>Two-step sign-in</li>
+  <li>Dashboards and reminders</li>
+  <li>Free trial</li>
+</ol>
+
+<h3>Online study books reader</h3>
+<p>An online reader and store for exam study books.</p>
+<p><b>Live site:</b> <a href="https://study.pgaccuracy.com">study.pgaccuracy.com</a></p>
+<p><b>Works with:</b> web browsers</p>
+<p><b>What it can do:</b> every topic is graded by how often it is asked, every answer is checked against the source text and every reference is one tap away. A title can be read as a book or topic by topic in a smart mode, with a free sample and online purchase. The first title has 841 pages, 589 graded topics, 4,400+ questions with answers and 2,600+ clickable references.</p>
+<p><b>Features</b></p>
+<ol>
+  <li>Topics graded by how often they are asked</li>
+  <li>Answers checked against the source text</li>
+  <li>Clickable references, one tap away</li>
+  <li>Book mode and a topic-by-topic smart mode</li>
+  <li>Free sample and online purchase</li>
+</ol>
+
+<h3>Retail store website</h3>
+<p>Website for a retail store, with a catalogue and ordering through WhatsApp.</p>
+<p><b>Live site:</b> <a href="https://nakodaempire.com">nakodaempire.com</a></p>
+<p><b>Works with:</b> web browsers on mobile and desktop, WhatsApp</p>
+<p><b>What it can do:</b> shoppers browse by category, search products, keep a wishlist and bag, and order through WhatsApp with price confirmation before payment. Customers can also send a photo of a school book list to the store.</p>
+<p><b>Features</b></p>
+<ol>
+  <li>Category menus and product search</li>
+  <li>Wishlist and bag</li>
+  <li>School book-list service: customers send a photo of the list</li>
+  <li>Ordering through WhatsApp with price confirmation before payment</li>
+  <li>Premium look on mobile and desktop</li>
+</ol>
+
+<h3>Professional-services firm website with client portal</h3>
+<p>Website for an audit, tax and advisory firm, with a secure client area.</p>
+<p><b>Live site:</b> <a href="https://kakhaniandassociates.com">kakhaniandassociates.com</a></p>
+<p><b>Works with:</b> web browsers; clients' filed returns</p>
+<p><b>What it can do:</b> presents the firm's services, team, vision and knowledge bank, and gives clients a secure area where they download their filed returns. Clean, fast and easy for the firm to update.</p>
+<p><b>Features</b></p>
+<ol>
+  <li>Service pages, team and vision</li>
+  <li>Knowledge bank</li>
+  <li>Secure client area for downloading filed returns</li>
+  <li>Privacy notice under India's data protection law</li>
+  <li>Easy for the firm to update</li>
+</ol>
+
+<h2>Apps</h2>
 
 <h3>Proforma Maker</h3>
 <p><b>Works with:</b> Android</p>
